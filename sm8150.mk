@@ -51,7 +51,7 @@ PRODUCT_PACKAGES += \
 
 # ANT+
 PRODUCT_PACKAGES += \
-    AntHalService-Soong
+    
 
 # Atrace
 PRODUCT_PACKAGES += \
@@ -126,7 +126,7 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES_DEBUG += \
     bootctl
 
-$(call soong_config_set,QTI_GPT_UTILS,USE_BSG_FRAMEWORK,false)
+$(call soong_config_set_bool,QTI_GPT_UTILS,USE_BSG_FRAMEWORK,false)
 
 # Camera
 PRODUCT_PACKAGES += \
@@ -139,7 +139,7 @@ PRODUCT_PACKAGES += \
 
 # Configstore
 PRODUCT_PACKAGES += \
-    disable_configstore
+    
 
 # Context Hub
 PRODUCT_PACKAGES += \
@@ -349,7 +349,7 @@ $(call soong_config_set,lineage_recovery,bootloader_message_offset,128)
 
 # RIL
 PRODUCT_PACKAGES += \
-    android.hardware.radio@1.4-service.lge
+    android.hardware.radio-service.lge
 
 # Rootdir
 PRODUCT_PACKAGES += \

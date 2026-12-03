@@ -1,8 +1,8 @@
-type fingerprint_device, dev_type;
+# duplikat -> hardware/lge/sepolicy: type fingerprint_device, dev_type;
 
-type encrypt_block_device, dev_type;
-type persdata_abt_block_device, dev_type;
-type power_block_device, dev_type;
-type sec_block_device, dev_type;
-type sns_block_device, dev_type;
-type drm_block_device, dev_type;
+# duplikat -> hardware/lge/sepolicy: type encrypt_block_device, dev_type;
+# duplikat -> hardware/lge/sepolicy: type persdata_abt_block_device, dev_type;
+# duplikat -> hardware/lge/sepolicy: type power_block_device, dev_type;
+# duplikat -> hardware/lge/sepolicy: type sec_block_device, dev_type;
+# duplikat -> hardware/lge/sepolicy: type sns_block_device, dev_type;
+# duplikat -> hardware/lge/sepolicy: type drm_block_device, dev_type;

@@ -1,6 +1,6 @@
-type qni, domain;
+# duplikat -> hardware/lge/sepolicy: type qni, domain;
 
-type qni_exec, exec_type, vendor_file_type, file_type;
+# duplikat -> hardware/lge/sepolicy: type qni_exec, exec_type, vendor_file_type, file_type;
 init_daemon_domain(qni)
 
 allow qni sysfs_qni:dir { r_file_perms search };

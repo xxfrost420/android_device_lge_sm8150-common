@@ -1,3 +1,3 @@
-attribute hal_lgdata;
-attribute hal_lgdata_client;
-attribute hal_lgdata_server;
+# duplikat -> hardware/lge/sepolicy: attribute hal_lgdata;
+# duplikat -> hardware/lge/sepolicy: attribute hal_lgdata_client;
+# duplikat -> hardware/lge/sepolicy: attribute hal_lgdata_server;

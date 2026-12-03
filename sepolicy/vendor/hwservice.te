@@ -1,1 +1,1 @@
-type hal_lgdata_hwservice, hwservice_manager_type;
+# duplikat -> hardware/lge/sepolicy: type hal_lgdata_hwservice, hwservice_manager_type;
