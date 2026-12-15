@@ -134,8 +134,8 @@ PRODUCT_PACKAGES += \
     libgui_vendor
 
 # Configstore
-PRODUCT_PACKAGES += \
-    disable_configstore
+#PRODUCT_PACKAGES += \
+#    disable_configstore
 
 # Context Hub
 PRODUCT_PACKAGES += \
